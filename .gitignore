@@ -1,0 +1,45 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Node / Frontend
+node_modules/
+dist/
+dist-ssr/
+.vercel/
+
+# Python / Backend
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+pytest.ini
+test/
+test_Permisson/
+test_Variety_Arroz/
+test_Verify_Token/
+src/ia/
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# Editor / OS
+.vscode/
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Project specific
+ArrozIA-backendError/
